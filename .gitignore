@@ -1,0 +1,60 @@
+## .NET gitignore
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# MSBuild
+[Mm][Ss][Bb]uild[Ll]og/
+
+# Test results
+TestResults/
+[Cc]overage*/
+
+# Publish output
+publish/
+PublishProfiles/
+
+# ASP.NET
+wwwroot/lib/
+appsettings.Development.json
+
+# User-specific secrets
+secrets.json
+*.pfx
+*.p12
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
